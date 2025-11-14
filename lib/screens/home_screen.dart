@@ -21,6 +21,18 @@ class HomeScreen extends StatelessWidget {
           ),
         ],
       ),
+      body: Center(
+        child: Text(
+          'Welcome to the Home Screen!',
+          style: TextStyle(fontSize: 24),
+        ),
+      ),
+      floatingActionButton: FloatingActionButton(
+        onPressed: () {},
+        backgroundColor: const Color.fromARGB(255, 205, 18, 18),
+        foregroundColor: Colors.white,
+        child: Icon(Icons.add),
+      ),
     );
   }
 }
