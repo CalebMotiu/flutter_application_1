@@ -16,7 +16,10 @@ class CarListItem extends StatelessWidget {
   Widget build(BuildContext context) {
     return ListTile(
       leading: Icon(leadingIcon),
-      title: Text(title),
+      title: Text(
+        title,
+        style: TextStyle(fontWeight: .bold),
+      ),
       subtitle: Text(subtitle),
       trailing: Icon(Icons.arrow_forward),
       onTap: () {},
