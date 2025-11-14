@@ -5,9 +5,22 @@ class HomeScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const Placeholder(
-      color: Color.fromARGB(255, 85, 255, 82),
-      strokeWidth: 20.0,
+    return Scaffold(
+      appBar: AppBar(
+        title: Text('Home screen'),
+        backgroundColor: const Color.fromARGB(255, 205, 18, 18),
+        foregroundColor: Colors.white,
+        actions: [
+          IconButton(
+            onPressed: () {},
+            icon: Icon(Icons.car_crash),
+          ),
+          IconButton(
+            onPressed: () {},
+            icon: Icon(Icons.airplanemode_active),
+          ),
+        ],
+      ),
     );
   }
 }
